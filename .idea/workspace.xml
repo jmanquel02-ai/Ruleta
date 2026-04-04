@@ -112,7 +112,7 @@
       <workItem from="1775201182345" duration="49000" />
       <workItem from="1775201274039" duration="58000" />
       <workItem from="1775201636985" duration="1624000" />
-      <workItem from="1775282381159" duration="1368000" />
+      <workItem from="1775282381159" duration="1736000" />
     </task>
     <task id="LOCAL-00001" summary="Initial setup">
       <option name="closed" value="true" />
@@ -146,7 +146,23 @@
       <option name="project" value="LOCAL" />
       <updated>1775283766301</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Implementación completa de ruleta con menú y estadísticas">
+      <option name="closed" value="true" />
+      <created>1775283802314</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1775283802314</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Implementación completa de ruleta con menú y estadísticas">
+      <option name="closed" value="true" />
+      <created>1775284142609</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1775284142609</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
