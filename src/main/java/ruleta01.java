@@ -42,8 +42,7 @@ public class ruleta01 {
         System.out.print("Seleccione una opción: ");
     }
 
-    public static int 1
-    leerOpcion(Scanner in) {
+    public static int leerOpcion(Scanner in) {
         while (!in.hasNextInt()) {
             System.out.print("Ingrese una opción válida (1, 2 o 3): ");
             in.next();
